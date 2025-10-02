@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
-import { cars } from "../data/cars";
+import { cars } from "../data/cars.js";
 import { storage } from "../utils/storage";
 import "./CarDetails.css";
 
