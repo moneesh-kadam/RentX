@@ -1,0 +1,74 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url("/your-hero-image.jpg") no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 80px;
+  margin-top: 70px; /* avoid navbar overlap */
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 40px 50px;
+  border-radius: 15px;
+  max-width: 500px;
+  color: white;
+  backdrop-filter: blur(10px);
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.hero-buttons a {
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.hero-buttons .btn-primary {
+  background: #ffcc00;
+  color: black;
+}
+
+.hero-buttons .btn-primary:hover {
+  background: #e6b800;
+}
+
+.hero-buttons .btn-secondary {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid white;
+  color: white;
+}
+
+.hero-buttons .btn-secondary:hover {
+  background: white;
+  color: black;
+}
+
+.hero-features {
+  margin-top: 10px;
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+.hero-features strong {
+  color: #fff;
+}

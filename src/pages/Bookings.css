@@ -1,0 +1,5 @@
+.book-table{ width:100%; border-collapse:collapse; }
+.book-table th,.book-table td{ padding:12px 10px; text-align:left; border-bottom:1px solid rgba(255,255,255,0.03); }
+.status{ padding:6px 10px; border-radius:999px; font-weight:700; font-size:13px; }
+.status.confirmed{ background: rgba(34,197,94,0.12); color:#86efac; }
+.status.cancelled{ background: rgba(239,68,68,0.12); color:#fca5a5; }

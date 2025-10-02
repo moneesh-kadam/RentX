@@ -1,0 +1,20 @@
+.nav-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: linear-gradient(180deg, rgba(6,10,15,0.35), rgba(6,10,15,0.15));
+  backdrop-filter: blur(8px);
+  border-bottom:1px solid rgba(255,255,255,0.02);
+}
+
+.brand{
+  color:var(--accent); font-weight:900; font-size:25px; text-decoration:none;
+}
+
+.nav-links{ display:flex; gap:12px; align-items:center; }
+
+.nav-link { color:var(--text); text-decoration:none; padding:8px 12px; border-radius:8px; transition: background .18s; }
+.nav-link:hover { background: rgba(255,255,255,0.02); }
+
+.user-chip { background:var(--glass); border:1px solid rgba(255,255,255,0.03); padding:6px 10px; border-radius:999px; color:var(--text); }
+.user-name { font-weight:700; font-size:13px; }
